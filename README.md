@@ -1,6 +1,6 @@
 # Supervisión industrial simulada — Tarea 5
 
-Proyecto académico individual de Lenguajes Interpretados, grupo 11.
+Proyecto académico individual de Lenguajes Interpretados.
 Integra tres escenarios independientes mediante un menú común; no existe conexión
 física entre equipos ni comunicación Modbus real. Los umbrales son los del
 modelo académico, no valores certificados de protección industrial.
